@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claim Your Survival Kit – Limited Time Entry</title>
+<meta name="description" content="Enter now for a chance to claim a Survival Kit. 1‑step email/ZIP entry. US residents only.">
+<meta name="theme-color" content="#0ea5e9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop stop-color='%2322c55e'/%3E%3Cstop stop-color='%230ea5e9' offset='1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect rx='14' width='64' height='64' fill='%230f172a'/%3E%3Cpath d='M18 27h28v16H18z' fill='url(%23g)'/%3E%3Cpath d='M22 22h20v6H22z' fill='%23e5e7eb'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b1220; --card:#0f172a; --text:#e5e7eb; --muted:#9ca3af;
+  --line:#1f2937; --accent1:#22c55e; --accent2:#0ea5e9; --warning:#f59e0b;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Helvetica,Arial,sans-serif;
+  background: radial-gradient(1000px 600px at 80% -10%, #0ea5e915, transparent),
+             radial-gradient(900px 500px at -10% 110%, #22c55e12, transparent),
+             var(--bg);
+  color:var(--text); line-height:1.6;
+}
+.wrap{max-width:1024px;margin:0 auto;padding:16px}
+header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(15,23,42,.9), rgba(15,23,42,.55));backdrop-filter: blur(6px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;color:#062014;font-weight:900}
+.brand b{letter-spacing:.3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch;padding:24px 16px 8px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.card{
+  background:linear-gradient(180deg, rgba(148,163,184,.08), transparent 40%) , var(--card);
+  border:1px solid var(--line); border-radius:22px; padding:22px;
+  box-shadow:0 14px 40px rgba(0,0,0,.28);
+  position:relative; overflow:hidden;
+}
+.card::after{
+  content:""; position:absolute; inset:-2px; border-radius:24px;
+  background: conic-gradient(from var(--a,0deg), transparent 0 40%, rgba(14,165,233,.25), transparent 60% 100%);
+  filter:blur(14px); z-index:0; animation:spin 10s linear infinite;
+}
+.card > *{position:relative; z-index:1}
+@keyframes spin{to{--a:360deg}}
+h1{font-size:clamp(26px,4.2vw,40px);line-height:1.15;margin:0 0 10px;font-weight:900}
+.sub{color:var(--muted);margin:4px 0 16px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.badge{font-size:12px;padding:6px 10px;border-radius:999px;background:#111827;border:1px solid var(--line);color:#cbd5e1;display:inline-flex;gap:8px;align-items:center}
+.badge .dot{width:8px;height:8px;border-radius:999px;background:var(--accent1)}
+.cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,var(--accent1),var(--accent2));
+  color:#04210f;text-decoration:none;font-weight:900;border-radius:14px;
+  padding:14px 18px;font-size:17px; box-shadow:0 14px 28px rgba(14,165,233,.35);
+  transition:transform .08s ease, box-shadow .2s ease;
+}
+.cta:hover{transform:translateY(-1px);box-shadow:0 16px 34px rgba(34,197,94,.32)}
+.notice{display:flex;gap:10px;align-items:flex-start;background:#06121a;border:1px solid #113244;border-radius:12px;padding:10px 12px;margin-top:12px}
+.tiny{font-size:12px;color:#9ca3af}
+details{background:#0b1220;border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:12px}
+summary{cursor:pointer;font-weight:700}
+/* right column visual */
+.preview{
+  display:grid;place-items:center;min-height:280px;border:1px dashed #334155;border-radius:16px;
+  background:
+    linear-gradient(135deg, rgba(14,165,233,.1), transparent 60%),
+    repeating-linear-gradient(45deg,#0b1220,#0b1220 12px,#101826 12px,#101826 24px);
+  color:#94a3b8
+}
+.preview span{background:rgba(2,6,23,.6);padding:6px 10px;border-radius:999px;border:1px solid var(--line)}
+/* countdown + progress */
+.metrics{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 8px}
+.metric{flex:1 1 160px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#0b1220}
+.metric b{display:block;font-size:18px}
+.progress{height:10px;background:#0f172a;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.progress > i{display:block;height:100%;width:80%;background:linear-gradient(90deg,var(--accent1),var(--accent2))}
+/* testimonials */
+.marquee{display:flex;gap:12px;overflow:hidden;mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);margin-top:12px}
+.marquee .pill{flex:0 0 auto;border:1px solid var(--line);border-radius:999px;padding:8px 12px;background:#0b1220;font-size:13px;color:#cbd5e1;white-space:nowrap}
+@keyframes slide {from {transform:translateX(0)} to {transform:translateX(-50%)}}
+.marquee .track{display:flex;gap:12px;animation:slide 22s linear infinite}
+/* sticky mobile bar */
+.stickybar{position:fixed;z-index:60;left:0;right:0;bottom:0;display:none;gap:10px;align-items:center;justify-content:center;background:rgba(2,6,23,.85);backdrop-filter:blur(6px);padding:10px;border-top:1px solid var(--line)}
+@media (max-width:900px){.stickybar{display:flex}}
+/* footer */
+.foot{color:#9ca3af;font-size:12px;text-align:center;margin:26px 0 90px}
+</style>
+<script>
+// Build offer URL and carry ?tid= param if present
+function offerUrl(){
+  var base = "https://singingfiles.com/show.php?l=0&u=2434128&id=71677";
+  var p = new URLSearchParams(location.search);
+  var tid = p.get("tid");
+  if(tid){ base += "&tid=" + encodeURIComponent(tid); }
+  return base;
+}
+function go(){ location.href = offerUrl(); }
+
+// Countdown to local midnight (urgency without lying)
+function setCountdown(){
+  var now = new Date();
+  var end = new Date(now);
+  end.setHours(23,59,59,999);
+  var ms = end - now;
+  if(ms < 0){ ms = 0; }
+  var s = Math.floor(ms/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60), ss=s%60;
+  document.getElementById("countdown").textContent = `${h}h ${m}m ${ss}s`;
+}
+setInterval(setCountdown, 1000); setCountdown();
+
+// Fake remaining slots bar (client-only visual)
+let remaining = Math.floor(200 - Math.random()*40); // start between 160-200
+function tick(){
+  remaining = Math.max(12, remaining - Math.floor(Math.random()*2)); // slow decrease
+  const pct = Math.max(8, Math.min(100, Math.round((remaining/200)*100)));
+  document.getElementById("slots").textContent = remaining + " entries left today";
+  document.getElementById("bar").style.width = pct + "%";
+}
+setInterval(tick, 2500); tick();
+
+// Duplicate testimonial track for infinite scroll
+window.addEventListener("DOMContentLoaded", ()=>{
+  const track = document.querySelector(".marquee .track");
+  if(track){ track.innerHTML += track.innerHTML; }
+});
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">SK</div>
+      <b>Survival Kit Entry • USA</b>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="Main promotion">
+    <div class="card">
+      <h1>Enter for a chance to claim a Survival Kit</h1>
+      <p class="sub">1‑step email/ZIP entry • US residents only • Takes less than 30 seconds</p>
+      <div class="badges" aria-label="Key highlights">
+        <div class="badge"><span class="dot"></span> Single Opt‑In</div>
+        <div class="badge"><span class="dot"></span> Mobile Friendly</div>
+        <div class="badge"><span class="dot"></span> Limited Time</div>
+      </div>
+
+      <div class="metrics" aria-label="Urgency indicators">
+        <div class="metric">
+          <span class="tiny">Offer ends in</span>
+          <b id="countdown" aria-live="polite">--</b>
+        </div>
+        <div class="metric">
+          <span class="tiny" id="slots">Updating…</span>
+          <div class="progress" aria-hidden="true"><i id="bar" style="width:72%"></i></div>
+        </div>
+      </div>
+
+      <p><a class="cta" href="javascript:void(0)" onclick="go()" aria-label="Continue to official entry">✅ Claim My Entry <small>(Continue)</small></a></p>
+      <div class="notice"><div>ℹ️</div><div class="tiny">By continuing, you’ll be redirected to the official entry page to provide your email and ZIP code. No purchase necessary.</div></div>
+
+      <details>
+        <summary>What happens next?</summary>
+        <div class="tiny">Tap “Continue” and you will be redirected to the official entry form. Enter a valid email address and ZIP code to submit your entry. Offer available to US residents, 18+. Void where prohibited.</div>
+      </details>
+
+      <div class="marquee" aria-label="Social proof">
+        <div class="track">
+          <div class="pill">⭐️⭐️⭐️⭐️☆ “Took 20 seconds.”</div>
+          <div class="pill">“Smooth on Android.”</div>
+          <div class="pill">“Great for camping packs.”</div>
+          <div class="pill">“Fast entry • no purchase.”</div>
+          <div class="pill">“Clean mobile page.”</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="preview"><span>Preview • Survival Kit</span></div>
+      <p class="tiny" style="margin-top:10px">Illustration only. Final entry form appears on the next page.</p>
+      <p><a class="cta" href="javascript:void(0)" onclick="go()">Continue to Official Entry</a></p>
+      <p class="tiny">If the button doesn’t work, <a href="#" onclick="location.href=offerUrl()">click here</a>.</p>
+    </div>
+  </section>
+
+  <section style="padding:8px 16px 24px">
+    <div class="card" style="padding:16px">
+      <h2 style="margin:0 0 6px;font-size:18px">Why people like this kit</h2>
+      <ul style="margin:6px 0 0; padding-left:18px">
+        <li>Practical items for emergency readiness and outdoor trips.</li>
+        <li>Simple one‑step entry—no long forms.</li>
+        <li>Optimized for mobile, especially Android devices.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">
+    © 2025. Promotional landing page. This site is not affiliated with any brand pictured.
+    <br>US residents 18+. Void where prohibited. See official terms on the entry page.
+  </p>
+</main>
+
+<!-- Sticky CTA for mobile -->
+<div class="stickybar" role="region" aria-label="Sticky action bar">
+  <button class="cta" onclick="go()">Claim My Entry</button>
+</div>
+
+<noscript>
+  <div style="padding:16px;text-align:center">
+    JavaScript is required. Continue here:
+    <a href="https://singingfiles.com/show.php?l=0&u=2434128&id=71677">https://singingfiles.com/show.php?l=0&u=2434128&id=71677</a>
+  </div>
+</noscript>
+</body>
+</html>
