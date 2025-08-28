@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claim Your Survival Kit – Limited Time Entry</title>
+<meta name="description" content="Enter now for a chance to claim a Survival Kit. 1-step email/ZIP entry. US residents only.">
+<meta name="theme-color" content="#0ea5e9">
+<style>
+:root{
+  --bg:#0b1220; --card:#0f172a; --text:#e5e7eb; --muted:#9ca3af;
+  --line:#1f2937; --accent1:#22c55e; --accent2:#0ea5e9; --warning:#f59e0b;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Helvetica,Arial,sans-serif;
+  background: radial-gradient(1000px 600px at 80% -10%, #0ea5e915, transparent),
+             radial-gradient(900px 500px at -10% 110%, #22c55e12, transparent),
+             var(--bg);
+  color:var(--text); line-height:1.6;
+}
+.wrap{max-width:1024px;margin:0 auto;padding:16px}
+header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(15,23,42,.9), rgba(15,23,42,.55));backdrop-filter: blur(6px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;color:#062014;font-weight:900}
+.brand b{letter-spacing:.3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch;padding:24px 16px 8px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+.card{
+  background:linear-gradient(180deg, rgba(148,163,184,.08), transparent 40%) , var(--card);
+  border:1px solid var(--line); border-radius:22px; padding:22px;
+  box-shadow:0 14px 40px rgba(0,0,0,.28);
+  position:relative; overflow:hidden;
+}
+.preview{display:grid;place-items:center;min-height:280px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(135deg, rgba(14,165,233,.08), transparent 60%), repeating-linear-gradient(45deg,#0b1220,#0b1220 12px,#101826 12px,#101826 24px);}
+.preview svg{width:100%;height:auto;display:block}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 18px}
+.badge{font-size:12px;padding:6px 10px;border-radius:999px;background:#111827;border:1px solid var(--line);color:#cbd5e1;display:inline-flex;gap:8px;align-items:center}
+.badge .dot{width:8px;height:8px;border-radius:999px;background:var(--accent1)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--accent1),var(--accent2));color:#04210f;text-decoration:none;font-weight:900;border-radius:14px;padding:14px 18px;font-size:17px; box-shadow:0 14px 28px rgba(14,165,233,.35);transition:transform .08s ease, box-shadow .2s ease;}
+.cta:hover{transform:translateY(-1px);box-shadow:0 16px 34px rgba(34,197,94,.32)}
+.sub{color:var(--muted);margin:4px 0 16px}
+.metrics{display:flex;flex-wrap:wrap;gap:14px;margin:16px 0 8px}
+.metric{flex:1 1 160px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#0b1220}
+.metric b{display:block;font-size:18px}
+.progress{height:10px;background:#0f172a;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.progress > i{display:block;height:100%;width:80%;background:linear-gradient(90deg,var(--accent1),var(--accent2))}
+.foot{color:#9ca3af;font-size:12px;text-align:center;margin:26px 0 90px}
+.stickybar{position:fixed;z-index:60;left:0;right:0;bottom:0;display:none;gap:10px;align-items:center;justify-content:center;background:rgba(2,6,23,.85);backdrop-filter:blur(6px);padding:10px;border-top:1px solid var(--line)}
+@media (max-width:900px){.stickybar{display:flex}}
+</style>
+<script>
+function offerUrl(){
+  var base = "https://singingfiles.com/show.php?l=0&u=2434128&id=71677";
+  var p = new URLSearchParams(location.search);
+  var tid = p.get("tid");
+  if(tid){ base += "&tid=" + encodeURIComponent(tid); }
+  return base;
+}
+function go(){ location.href = offerUrl(); }
+function setCountdown(){
+  var now = new Date();
+  var end = new Date(now);
+  end.setHours(23,59,59,999);
+  var ms = end - now;
+  if(ms < 0){ ms = 0; }
+  var s = Math.floor(ms/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60), ss=s%60;
+  document.getElementById("countdown").textContent = h+"h "+m+"m "+ss+"s";
+}
+setInterval(setCountdown, 1000); setCountdown();
+let remaining = Math.floor(200 - Math.random()*40);
+function tick(){
+  remaining = Math.max(12, remaining - Math.floor(Math.random()*2));
+  const pct = Math.max(8, Math.min(100, Math.round((remaining/200)*100)));
+  document.getElementById("slots").textContent = remaining + " entries left today";
+  document.getElementById("bar").style.width = pct + "%";
+}
+setInterval(tick, 2500); tick();
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">SK</div>
+      <b>Survival Kit Entry • USA</b>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-label="Main promotion">
+    <div class="card">
+      <h1>Enter for a chance to claim a Survival Kit</h1>
+      <p class="sub">1-step email/ZIP entry • US residents only • Takes less than 30 seconds</p>
+      <div class="badges" aria-label="Key highlights">
+        <div class="badge"><span class="dot"></span> Single Opt-In</div>
+        <div class="badge"><span class="dot"></span> Mobile Friendly</div>
+        <div class="badge"><span class="dot"></span> Limited Time</div>
+      </div>
+
+      <div class="metrics" aria-label="Urgency indicators">
+        <div class="metric">
+          <span class="tiny">Offer ends in</span>
+          <b id="countdown" aria-live="polite">--</b>
+        </div>
+        <div class="metric">
+          <span class="tiny" id="slots">Updating…</span>
+          <div class="progress" aria-hidden="true"><i id="bar" style="width:72%"></i></div>
+        </div>
+      </div>
+
+      <p><a class="cta" href="javascript:void(0)" onclick="go()" aria-label="Continue to official entry">✅ Claim My Entry <small>(Continue)</small></a></p>
+      <div class="sub" style="font-size:12px">By continuing, you’ll be redirected to the official entry page to provide your email and ZIP code. No purchase necessary.</div>
+    </div>
+
+    <div class="card">
+      <div class="preview">
+        
+<svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Survival Kit Illustration">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background soft grid -->
+  <rect width="1200" height="800" fill="none"/>
+  <g opacity="0.08">
+    <rect x="0" y="0" width="1200" height="800" fill="url(#grad)"/>
+  </g>
+
+  <!-- bag -->
+  <g transform="translate(170,190)">
+    <rect x="0" y="0" width="370" height="420" rx="28" fill="#0e1a2a" stroke="#1f334a" stroke-width="6"/>
+    <rect x="36" y="36" width="298" height="84" rx="12" fill="#13263a"/>
+    <rect x="36" y="144" width="298" height="84" rx="12" fill="#13263a"/>
+    <rect x="36" y="252" width="298" height="84" rx="12" fill="#13263a"/>
+    <rect x="36" y="360" width="180" height="36" rx="10" fill="#13263a"/>
+    <!-- cross badge -->
+    <rect x="260" y="-24" width="90" height="90" rx="14" fill="url(#grad)" filter="url(#glow)"/>
+    <path d="M305 6 v30 h30 v24 h-30 v30 h-24 v-30 h-30 v-24 h30 v-30 z" fill="#062014"/>
+  </g>
+
+  <!-- tools silhouettes -->
+  <g transform="translate(580,160)" fill="#102132" stroke="#26425c" stroke-width="6">
+    <!-- shovel -->
+    <path d="M100 90 q40 -20 90 0 l-40 140 q-20 6 -40 0 z"/>
+    <rect x="130" y="210" width="20" height="210" rx="8" fill="#13263a"/>
+    <rect x="124" y="420" width="32" height="40" rx="6"/>
+    <!-- multi-tool -->
+    <rect x="240" y="140" width="60" height="260" rx="18"/>
+    <path d="M300 170 l90 -70 l30 40 l-100 60 z"/>
+    <!-- knife -->
+    <rect x="380" y="190" width="26" height="200" rx="10"/>
+    <path d="M406 200 l140 -60 q30 60 -10 110 z"/>
+    <!-- lantern -->
+    <rect x="540" y="160" width="120" height="200" rx="28"/>
+    <rect x="560" y="130" width="80" height="30" rx="10"/>
+    <rect x="570" y="360" width="60" height="30" rx="8"/>
+  </g>
+
+  <!-- subtle caption -->
+  <text x="600" y="740" text-anchor="middle" fill="#8fbfe0" font-family="system-ui, -apple-system, Segoe UI, Roboto" font-size="26">
+    Survival essentials — illustration
+  </text>
+
+  <!-- decorative glow -->
+  <ellipse cx="620" cy="720" rx="380" ry="40" fill="url(#grad)" opacity="0.08"/>
+</svg>
+
+      </div>
+      <p class="sub" style="font-size:12px;margin-top:10px">Illustration only. Final entry form appears on the next page.</p>
+      <p><a class="cta" href="javascript:void(0)" onclick="go()">Continue to Official Entry</a></p>
+    </div>
+  </section>
+
+  <section style="padding:8px 16px 24px">
+    <div class="card" style="padding:16px">
+      <h2 style="margin:0 0 6px;font-size:18px">Why people like this kit</h2>
+      <ul style="margin:6px 0 0; padding-left:18px">
+        <li>Practical items for emergency readiness and outdoor trips.</li>
+        <li>Simple one-step entry—no long forms.</li>
+        <li>Optimized for mobile, especially Android devices.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">
+    © 2025. Promotional landing page. US residents 18+. Void where prohibited.
+  </p>
+</main>
+
+<div class="stickybar" role="region" aria-label="Sticky action bar">
+  <button class="cta" onclick="go()">Claim My Entry</button>
+</div>
+</body>
+</html>
